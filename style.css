@@ -1,0 +1,46 @@
+.card {
+  background-color: white;
+  max-width: 600px;          /* card won't get wider than 600px */
+  margin: 40px auto;         /* 40px top/bottom, "auto" centers it left/right */
+  padding: 30px;             /* space inside the card */
+  border-radius: 12px;       /* rounded corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);  /* soft shadow */
+}
+
+.photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;        /* 50% = perfect circle */
+}
+.parent {
+  display: flex;          /* turn flexbox on, so the children go in a row */
+  gap: 20px;              /* space between the children */
+  align-items: center;    /* center them vertically */
+  justify-content: center;/* center them horizontally */
+}
+/* Photo and name side by side */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Skills as pill-shaped tags in a row */
+.skills {
+  display: flex;
+  gap: 10px;
+  list-style: none;          /* remove the bullet dots */
+  padding: 0;
+  flex-wrap: wrap;           /* go to next line if not enough space */
+}
+
+.skills li {
+  background-color: #dbeafe;
+  color: #1e40af;
+  padding: 6px 14px;         /* 6px top/bottom, 14px left/right */
+  border-radius: 20px;
+}
+.skills li:hover {
+  background-color: #2563eb;
+  color: white;
+}
